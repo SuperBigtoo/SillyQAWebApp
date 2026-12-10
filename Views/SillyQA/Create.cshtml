@@ -1,0 +1,36 @@
+@model SillyQAWebApp.Models.SillyQA
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>SillyQA</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="SillyQuestion" class="control-label">Silly Question</label>
+                <input asp-for="SillyQuestion" class="form-control" />
+                <span asp-validation-for="SillyQuestion" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="SillyAnswer" class="control-label">Silly Answer</label>
+                <input asp-for="SillyAnswer" class="form-control" />
+                <span asp-validation-for="SillyAnswer" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>

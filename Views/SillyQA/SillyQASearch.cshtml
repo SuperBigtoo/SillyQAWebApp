@@ -1,0 +1,22 @@
+<h4>Search SillyQA</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="ShowSillyQASearchResults">
+
+            <div class="form-group mb-3">
+                <label for="searchPhrase" class="control-label">Silly Answer</label>
+                <input name="searchPhrase" class="form-control" />
+            </div>
+
+            <div class="form-group mb-3">
+                <input type="submit" value="Search" class="btn btn-primary" />
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>

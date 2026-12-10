@@ -1,8 +1,8 @@
-using JokerWebApp.Models;
+using SillyQAWebApp.Models;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
 
-namespace JokerWebApp.Controllers
+namespace SillyQAWebApp.Controllers
 {
     public class HomeController : Controller
     {

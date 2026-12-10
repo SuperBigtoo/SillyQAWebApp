@@ -1,4 +1,4 @@
-using JokerWebApp.Data;
+using SillyQAWebApp.Data;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 

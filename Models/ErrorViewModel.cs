@@ -1,4 +1,4 @@
-namespace JokerWebApp.Models
+namespace SillyQAWebApp.Models
 {
     public class ErrorViewModel
     {
